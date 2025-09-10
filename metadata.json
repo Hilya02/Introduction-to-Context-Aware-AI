@@ -1,0 +1,5 @@
+{
+  "name": "Context-Aware AI Code Generation Demo",
+  "description": "A React application demonstrating how live documentation, injected by a context-aware AI tool like Context7, can improve code generation for features using the latest Gemini API capabilities.",
+  "requestFramePermissions": []
+}
